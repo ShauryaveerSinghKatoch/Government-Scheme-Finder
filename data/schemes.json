@@ -1,0 +1,2970 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": {
+      "en": "PM-KISAN Samman Nidhi",
+      "hi": "पीएम-किसान सम्मान निधि"
+    },
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "level": "central",
+    "applicableStates": [],
+    "category": "agriculture",
+    "description": {
+      "en": "Income support for farmer families that own cultivable land.",
+      "hi": "खेती की ज़मीन वाले किसान परिवारों को आर्थिक मदद।"
+    },
+    "benefits": [
+      {
+        "en": "₹6,000 per year in three instalments of ₹2,000, paid to the bank account",
+        "hi": "साल में ₹6,000, ₹2,000 की तीन किस्तों में, सीधे बैंक खाते में"
+      }
+    ],
+    "beneficiary": "self",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "eq",
+          "value": "farmer"
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "landHoldingAcres",
+          "op": "gt",
+          "value": 0
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Land must be recorded in the farmer's name; a holding-date cut-off applies. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "Land must be recorded in your name",
+        "hi": "ज़मीन आपके नाम पर दर्ज होनी चाहिए",
+        "capsStatus": false
+      },
+      {
+        "en": "Income-tax payers, most government employees and some professionals are excluded",
+        "hi": "आयकर दाता, अधिकतर सरकारी कर्मचारी और कुछ पेशेवर इसमें शामिल नहीं हैं",
+        "capsStatus": false
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Land ownership papers",
+        "hi": "ज़मीन के कागज़ात"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://pmkisan.gov.in/",
+    "sources": [
+      "https://pmkisan.gov.in/"
+    ],
+    "lastVerified": null,
+    "todo": "Compare the exclusion list and land-date cut-off with the current operational guidelines."
+  },
+  {
+    "id": "pmfby",
+    "name": {
+      "en": "PM Fasal Bima Yojana (crop insurance)",
+      "hi": "पीएम फसल बीमा योजना"
+    },
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "level": "central",
+    "applicableStates": [],
+    "category": "agriculture",
+    "description": {
+      "en": "Crop insurance against loss from natural calamities, pests and diseases.",
+      "hi": "प्राकृतिक आपदा, कीट और रोग से फसल नुकसान का बीमा।"
+    },
+    "benefits": [
+      {
+        "en": "Insurance payout for notified crop losses at a subsidised premium",
+        "hi": "रियायती प्रीमियम पर अधिसूचित फसल नुकसान का बीमा"
+      }
+    ],
+    "beneficiary": "self",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "eq",
+          "value": "farmer"
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Tenant farmers and sharecroppers may also be covered. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "Your crop and area must be notified for the season, and you must apply before the cut-off date",
+        "hi": "आपकी फसल और इलाका उस मौसम के लिए अधिसूचित होना चाहिए और आखिरी तारीख से पहले आवेदन करना होगा",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Land ownership papers",
+        "hi": "ज़मीन के कागज़ात"
+      },
+      {
+        "en": "Sowing certificate",
+        "hi": "बुवाई प्रमाण पत्र"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://pmfby.gov.in/",
+    "sources": [],
+    "lastVerified": null,
+    "todo": "Amounts and rules come from general knowledge of the scheme and have not been compared with the official portal yet. Premium rates are left out until confirmed."
+  },
+  {
+    "id": "pm-kmy",
+    "name": {
+      "en": "PM Kisan Maandhan Yojana (farmer pension)",
+      "hi": "पीएम किसान मानधन योजना"
+    },
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "level": "central",
+    "applicableStates": [],
+    "category": "pension",
+    "description": {
+      "en": "Contributory pension for small and marginal farmers.",
+      "hi": "छोटे और सीमांत किसानों के लिए अंशदायी पेंशन।"
+    },
+    "benefits": [
+      {
+        "en": "Pension of ₹3,000 per month after age 60; the government matches your contribution",
+        "hi": "60 साल की उम्र के बाद ₹3,000 महीना पेंशन; सरकार आपके बराबर अंशदान करती है"
+      }
+    ],
+    "beneficiary": "self",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "eq",
+          "value": "farmer"
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "age",
+          "op": "between",
+          "value": [
+            18,
+            40
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "landHoldingAcres",
+          "op": "between",
+          "value": [
+            0.01,
+            4.95
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Up to 2 hectares (about 4.94 acres). Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "Members of EPFO, ESIC or NPS and income-tax payers are excluded",
+        "hi": "ईपीएफओ, ईएसआईसी या एनपीएस के सदस्य और आयकर दाता शामिल नहीं हैं",
+        "capsStatus": false
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Land ownership papers",
+        "hi": "ज़मीन के कागज़ात"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://maandhan.in/",
+    "sources": [
+      "https://maandhan.in/"
+    ],
+    "lastVerified": null,
+    "todo": "pmkmy.gov.in is the scheme portal but served an invalid certificate when checked. Compare with the official portal; current values come from secondary sources."
+  },
+  {
+    "id": "kcc",
+    "name": {
+      "en": "Kisan Credit Card",
+      "hi": "किसान क्रेडिट कार्ड"
+    },
+    "ministry": "Ministry of Agriculture and Farmers Welfare",
+    "level": "central",
+    "applicableStates": [],
+    "category": "agriculture",
+    "description": {
+      "en": "Short-term bank credit for farming, animal husbandry and fisheries.",
+      "hi": "खेती, पशुपालन और मछली पालन के लिए बैंक से कम समय का कर्ज़।"
+    },
+    "benefits": [
+      {
+        "en": "Working-capital loan at a subsidised interest rate",
+        "hi": "रियायती ब्याज दर पर खेती के खर्च के लिए कर्ज़"
+      }
+    ],
+    "beneficiary": "self",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "eq",
+          "value": "farmer"
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Tenant farmers, sharecroppers and groups may also apply. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "age",
+          "op": "gte",
+          "value": 18
+        },
+        "weight": 1,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "The bank decides the loan and its limit",
+        "hi": "कर्ज़ और उसकी सीमा बैंक तय करता है",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Land ownership papers",
+        "hi": "ज़मीन के कागज़ात"
+      },
+      {
+        "en": "Passport-size photo",
+        "hi": "पासपोर्ट साइज़ फोटो"
+      }
+    ],
+    "applicationUrl": "https://www.jansamarth.in/",
+    "sources": [],
+    "lastVerified": null,
+    "todo": "Loan limit and interest rate left empty: both were revised recently and are unconfirmed."
+  },
+  {
+    "id": "pmjay",
+    "name": {
+      "en": "Ayushman Bharat PM-JAY",
+      "hi": "आयुष्मान भारत पीएम-जय"
+    },
+    "ministry": "Ministry of Health and Family Welfare (National Health Authority)",
+    "level": "central",
+    "applicableStates": [],
+    "category": "health",
+    "description": {
+      "en": "Cashless hospital treatment for listed low-income families.",
+      "hi": "सूची में शामिल कम आय वाले परिवारों का अस्पताल में कैशलेस इलाज।"
+    },
+    "benefits": [
+      {
+        "en": "Hospital cover of up to ₹5 lakh per family per year",
+        "hi": "हर परिवार को साल में ₹5 लाख तक का अस्पताल इलाज"
+      }
+    ],
+    "beneficiary": "household",
+    "eligibility": [
+      {
+        "rule": {
+          "any": [
+            {
+              "field": "bplCard",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "rationCardType",
+              "op": "in",
+              "value": [
+                "AAY",
+                "PHH",
+                "BPL"
+              ]
+            },
+            {
+              "field": "occupation",
+              "op": "in",
+              "value": [
+                "daily-wage",
+                "agricultural-labourer",
+                "street-vendor"
+              ]
+            }
+          ]
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Proxy only: actual eligibility is by the SECC 2011 / state beneficiary list, not by these fields. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "Your family must be on the official beneficiary list",
+        "hi": "आपका परिवार सरकारी लाभार्थी सूची में होना चाहिए",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Ration card",
+        "hi": "राशन कार्ड"
+      }
+    ],
+    "applicationUrl": "https://beneficiary.nha.gov.in/",
+    "sources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2099545"
+    ],
+    "lastVerified": null,
+    "todo": "States extend PM-JAY with their own lists; add state-specific rules."
+  },
+  {
+    "id": "ayushman-vay-vandana",
+    "name": {
+      "en": "Ayushman Vay Vandana Card (age 70+)",
+      "hi": "आयुष्मान वय वंदना कार्ड (70+ उम्र)"
+    },
+    "ministry": "Ministry of Health and Family Welfare (National Health Authority)",
+    "level": "central",
+    "applicableStates": [],
+    "category": "health",
+    "description": {
+      "en": "PM-JAY health cover for everyone aged 70 or above, whatever their income.",
+      "hi": "70 साल या उससे ज़्यादा उम्र के सभी लोगों का स्वास्थ्य बीमा, आय कुछ भी हो।"
+    },
+    "benefits": [
+      {
+        "en": "Free treatment of up to ₹5 lakh per year in listed hospitals",
+        "hi": "सूचीबद्ध अस्पतालों में साल में ₹5 लाख तक का मुफ्त इलाज"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "age",
+          "op": "gte",
+          "value": 70
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Age as recorded in Aadhaar. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "People covered by CGHS, ECHS or similar must choose one scheme",
+        "hi": "सीजीएचएस, ईसीएचएस जैसी योजना वालों को एक योजना चुननी होगी",
+        "capsStatus": false
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      }
+    ],
+    "applicationUrl": "https://beneficiary.nha.gov.in/",
+    "sources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2099545",
+      "https://www.nha.gov.in/img/resources/English_FAQs_related_to_the_benefits_for_senior_citizens.pdf"
+    ],
+    "lastVerified": "2026-12-04",
+    "todo": null
+  },
+  {
+    "id": "pmay-g",
+    "name": {
+      "en": "PM Awaas Yojana – Gramin (rural housing)",
+      "hi": "पीएम आवास योजना – ग्रामीण"
+    },
+    "ministry": "Ministry of Rural Development",
+    "level": "central",
+    "applicableStates": [],
+    "category": "housing",
+    "description": {
+      "en": "Help to build a pucca house for rural families that are houseless or live in a kutcha house.",
+      "hi": "बेघर या कच्चे घर में रहने वाले ग्रामीण परिवारों को पक्का घर बनाने में मदद।"
+    },
+    "benefits": [
+      {
+        "en": "₹1.20 lakh in plain areas, ₹1.30 lakh in hilly and north-eastern areas",
+        "hi": "मैदानी इलाकों में ₹1.20 लाख, पहाड़ी और पूर्वोत्तर इलाकों में ₹1.30 लाख"
+      }
+    ],
+    "beneficiary": "household",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "housingStatus",
+          "op": "in",
+          "value": [
+            "houseless",
+            "kutcha",
+            "rented"
+          ]
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "ruralUrban",
+          "op": "eq",
+          "value": "rural"
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "Your family must be selected through the Awaas+ list and the Gram Sabha",
+        "hi": "आपका परिवार आवास+ सूची और ग्राम सभा से चुना जाना चाहिए",
+        "capsStatus": true
+      },
+      {
+        "en": "Exclusion rules on vehicles, land and income apply",
+        "hi": "गाड़ी, ज़मीन और आय से जुड़ी शर्तें लागू हैं",
+        "capsStatus": false
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://pmayg.dord.gov.in/",
+    "sources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2117394"
+    ],
+    "lastVerified": "2026-12-04",
+    "todo": "Add the 10 modified exclusion criteria once confirmed from the Framework for Implementation."
+  },
+  {
+    "id": "pmay-u-2",
+    "name": {
+      "en": "PM Awas Yojana – Urban 2.0",
+      "hi": "पीएम आवास योजना – शहरी 2.0"
+    },
+    "ministry": "Ministry of Housing and Urban Affairs",
+    "level": "central",
+    "applicableStates": [],
+    "category": "housing",
+    "description": {
+      "en": "Help for urban families without a pucca house to build, buy or rent a home.",
+      "hi": "बिना पक्के घर वाले शहरी परिवारों को घर बनाने, खरीदने या किराए पर लेने में मदद।"
+    },
+    "benefits": [
+      {
+        "en": "Assistance of up to ₹2.50 lakh per house, or a home-loan interest subsidy, depending on income group",
+        "hi": "आय वर्ग के अनुसार हर घर पर ₹2.50 लाख तक की मदद या होम लोन के ब्याज पर सब्सिडी"
+      }
+    ],
+    "beneficiary": "household",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "housingStatus",
+          "op": "in",
+          "value": [
+            "houseless",
+            "kutcha",
+            "semi-pucca",
+            "rented"
+          ]
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "ruralUrban",
+          "op": "eq",
+          "value": "urban"
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "annualFamilyIncome",
+          "op": "lte",
+          "value": 900000
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "EWS up to ₹3 lakh, LIG up to ₹6 lakh, MIG up to ₹9 lakh. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "No one in the family may own a pucca house anywhere in India",
+        "hi": "परिवार में किसी के नाम देश में कहीं भी पक्का घर नहीं होना चाहिए",
+        "capsStatus": false
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Income certificate",
+        "hi": "आय प्रमाण पत्र"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://pmaymis.gov.in/",
+    "sources": [
+      "https://pmaymis.gov.in/PMAYMIS2_2024/PmayDefault.aspx"
+    ],
+    "lastVerified": "2026-12-04",
+    "todo": null
+  },
+  {
+    "id": "pmuy",
+    "name": {
+      "en": "PM Ujjwala Yojana (cooking gas)",
+      "hi": "पीएम उज्ज्वला योजना"
+    },
+    "ministry": "Ministry of Petroleum and Natural Gas",
+    "level": "central",
+    "applicableStates": [],
+    "category": "women",
+    "description": {
+      "en": "Deposit-free LPG connection for adult women from poor households.",
+      "hi": "गरीब परिवारों की वयस्क महिलाओं को बिना जमा राशि के गैस कनेक्शन।"
+    },
+    "benefits": [
+      {
+        "en": "LPG connection without a security deposit",
+        "hi": "बिना जमानत राशि के एलपीजी कनेक्शन"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "gender",
+          "op": "eq",
+          "value": "female"
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "age",
+          "op": "gte",
+          "value": 18
+        },
+        "weight": 1,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "any": [
+            {
+              "field": "bplCard",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "rationCardType",
+              "op": "in",
+              "value": [
+                "AAY",
+                "PHH",
+                "BPL"
+              ]
+            },
+            {
+              "field": "casteCategory",
+              "op": "in",
+              "value": [
+                "SC",
+                "ST"
+              ]
+            }
+          ]
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "One of several qualifying categories. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "The household must not already have an LPG connection",
+        "hi": "घर में पहले से गैस कनेक्शन नहीं होना चाहिए",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Ration card",
+        "hi": "राशन कार्ड"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://pmuy.gov.in/",
+    "sources": [
+      "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-continuation-of-targeted-subsidy-for-pradhan-mantri-ujjwala-yojana-consumers-for-2025-26-at-rs-12000-crore/"
+    ],
+    "lastVerified": null,
+    "todo": "Refill subsidy left out: the number of subsidised refills was reportedly cut in 2026 and is unconfirmed."
+  },
+  {
+    "id": "pmmvy",
+    "name": {
+      "en": "PM Matru Vandana Yojana (maternity benefit)",
+      "hi": "पीएम मातृ वंदना योजना"
+    },
+    "ministry": "Ministry of Women and Child Development",
+    "level": "central",
+    "applicableStates": [],
+    "category": "women",
+    "description": {
+      "en": "Cash support for pregnant and breastfeeding women.",
+      "hi": "गर्भवती और स्तनपान कराने वाली महिलाओं को नकद सहायता।"
+    },
+    "benefits": [
+      {
+        "en": "₹5,000 for the first child",
+        "hi": "पहले बच्चे पर ₹5,000"
+      },
+      {
+        "en": "₹6,000 for the second child if it is a girl",
+        "hi": "दूसरा बच्चा बेटी हो तो ₹6,000"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "isPregnantOrLactating",
+          "op": "eq",
+          "value": true
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "For the first child, or a second child who is a girl; the mother must belong to a listed group (for example BPL, SC/ST, e-Shram or job-card holder) and meet the minimum age",
+        "hi": "पहले बच्चे के लिए, या दूसरी संतान बेटी होने पर; माँ किसी तय वर्ग (जैसे बीपीएल, एससी/एसटी, ई-श्रम या जॉब कार्ड धारक) से और न्यूनतम उम्र की होनी चाहिए",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Mother and Child Protection (MCP) card",
+        "hi": "मातृ एवं शिशु सुरक्षा (एमसीपी) कार्ड"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      },
+      {
+        "en": "Ration card",
+        "hi": "राशन कार्ड"
+      }
+    ],
+    "applicationUrl": "https://pmmvy.wcd.gov.in/",
+    "sources": [
+      "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/aug/doc2025825619601.pdf",
+      "https://www.myscheme.gov.in/schemes/pmmvy"
+    ],
+    "lastVerified": null,
+    "todo": "Amounts checked against PIB. Turn the eligible groups, minimum age and registration deadline into rules once confirmed."
+  },
+  {
+    "id": "sukanya-samriddhi",
+    "name": {
+      "en": "Sukanya Samriddhi Yojana",
+      "hi": "सुकन्या समृद्धि योजना"
+    },
+    "ministry": "Ministry of Finance, Department of Economic Affairs",
+    "level": "central",
+    "applicableStates": [],
+    "category": "women",
+    "description": {
+      "en": "Small-savings account for a girl child, opened by a parent or guardian.",
+      "hi": "बेटी के नाम बचत खाता, जिसे माता-पिता या अभिभावक खोलते हैं।"
+    },
+    "benefits": [
+      {
+        "en": "Government-backed savings with interest set every quarter",
+        "hi": "सरकार समर्थित बचत, ब्याज दर हर तिमाही तय होती है"
+      }
+    ],
+    "beneficiary": "family",
+    "relations": [
+      "daughter"
+    ],
+    "eligibility": [
+      {
+        "rule": {
+          "field": "relation",
+          "op": "eq",
+          "value": "daughter"
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "age",
+          "op": "lt",
+          "value": 10
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "Usually for at most two girls in a family",
+        "hi": "आम तौर पर एक परिवार की अधिकतम दो बेटियों के लिए",
+        "capsStatus": false
+      }
+    ],
+    "documents": [
+      {
+        "en": "Birth certificate of the girl",
+        "hi": "बेटी का जन्म प्रमाण पत्र"
+      },
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Passport-size photo",
+        "hi": "पासपोर्ट साइज़ फोटो"
+      }
+    ],
+    "applicationUrl": "https://www.indiapost.gov.in/",
+    "sources": [],
+    "lastVerified": null,
+    "todo": "Amounts and rules come from general knowledge of the scheme and have not been compared with the official portal yet. Deposit limits and interest rate left empty."
+  },
+  {
+    "id": "nsp-pm-usp-csss",
+    "name": {
+      "en": "PM-USP Central Sector Scholarship (college)",
+      "hi": "पीएम-यूएसपी केंद्रीय छात्रवृत्ति (कॉलेज)"
+    },
+    "ministry": "Ministry of Education",
+    "level": "central",
+    "applicableStates": [],
+    "category": "education",
+    "description": {
+      "en": "Scholarship for college students with high Class 12 marks from lower-income families.",
+      "hi": "12वीं में अच्छे अंक वाले कम आय परिवारों के कॉलेज छात्रों के लिए छात्रवृत्ति।"
+    },
+    "benefits": [
+      {
+        "en": "₹12,000 per year for the first three years of college, ₹20,000 per year at postgraduate level",
+        "hi": "कॉलेज के पहले तीन साल ₹12,000 सालाना, पोस्ट ग्रेजुएशन में ₹20,000 सालाना"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "eq",
+          "value": "student"
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "educationLevel",
+          "op": "in",
+          "value": [
+            "undergraduate",
+            "postgraduate"
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Regular degree courses only. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "annualFamilyIncome",
+          "op": "lte",
+          "value": 450000
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "Class 12 marks must be above the 80th percentile of the board, in a regular degree course, with no other scholarship",
+        "hi": "12वीं के अंक बोर्ड के 80 परसेंटाइल से ऊपर हों, नियमित डिग्री कोर्स हो और कोई दूसरी छात्रवृत्ति न हो",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Last mark sheets",
+        "hi": "पिछली कक्षाओं की मार्कशीट"
+      },
+      {
+        "en": "Income certificate",
+        "hi": "आय प्रमाण पत्र"
+      },
+      {
+        "en": "Admission proof or fee receipt",
+        "hi": "दाखिले का प्रमाण या फीस रसीद"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://scholarships.gov.in/",
+    "sources": [
+      "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_06022024.pdf"
+    ],
+    "lastVerified": "2026-12-04",
+    "todo": null
+  },
+  {
+    "id": "nsp-post-matric-sc",
+    "name": {
+      "en": "Post-Matric Scholarship for SC students",
+      "hi": "एससी छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति"
+    },
+    "ministry": "Ministry of Social Justice and Empowerment",
+    "level": "central",
+    "applicableStates": [],
+    "category": "education",
+    "description": {
+      "en": "Support for SC students studying after Class 10.",
+      "hi": "10वीं के बाद पढ़ने वाले एससी छात्रों की मदद।"
+    },
+    "benefits": [
+      {
+        "en": "Course fees and a yearly academic allowance, depending on the course",
+        "hi": "कोर्स के अनुसार फीस और सालाना भत्ता"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "eq",
+          "value": "student"
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "casteCategory",
+          "op": "eq",
+          "value": "SC"
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "educationLevel",
+          "op": "in",
+          "value": [
+            "higher-secondary",
+            "diploma-iti",
+            "undergraduate",
+            "postgraduate"
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "annualFamilyIncome",
+          "op": "lte",
+          "value": 250000
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "An increase has been proposed but was not in force when last checked. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Caste certificate",
+        "hi": "जाति प्रमाण पत्र"
+      },
+      {
+        "en": "Income certificate",
+        "hi": "आय प्रमाण पत्र"
+      },
+      {
+        "en": "Last mark sheets",
+        "hi": "पिछली कक्षाओं की मार्कशीट"
+      },
+      {
+        "en": "Admission proof or fee receipt",
+        "hi": "दाखिले का प्रमाण या फीस रसीद"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://scholarships.gov.in/",
+    "sources": [],
+    "lastVerified": null,
+    "todo": "Income limit comes from secondary sources. Many states run this on their own portal (e.g. scholarship.up.gov.in, MahaDBT)."
+  },
+  {
+    "id": "nsp-post-matric-st",
+    "name": {
+      "en": "Post-Matric Scholarship for ST students",
+      "hi": "एसटी छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति"
+    },
+    "ministry": "Ministry of Tribal Affairs",
+    "level": "central",
+    "applicableStates": [],
+    "category": "education",
+    "description": {
+      "en": "Support for ST students studying after Class 10.",
+      "hi": "10वीं के बाद पढ़ने वाले एसटी छात्रों की मदद।"
+    },
+    "benefits": [
+      {
+        "en": "Course fees and a maintenance allowance, depending on the course",
+        "hi": "कोर्स के अनुसार फीस और भत्ता"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "eq",
+          "value": "student"
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "casteCategory",
+          "op": "eq",
+          "value": "ST"
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "educationLevel",
+          "op": "in",
+          "value": [
+            "higher-secondary",
+            "diploma-iti",
+            "undergraduate",
+            "postgraduate"
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "annualFamilyIncome",
+          "op": "lte",
+          "value": 250000
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Caste certificate",
+        "hi": "जाति प्रमाण पत्र"
+      },
+      {
+        "en": "Income certificate",
+        "hi": "आय प्रमाण पत्र"
+      },
+      {
+        "en": "Last mark sheets",
+        "hi": "पिछली कक्षाओं की मार्कशीट"
+      },
+      {
+        "en": "Admission proof or fee receipt",
+        "hi": "दाखिले का प्रमाण या फीस रसीद"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://scholarships.gov.in/",
+    "sources": [],
+    "lastVerified": null,
+    "todo": "Amounts and rules come from general knowledge of the scheme and have not been compared with the official portal yet."
+  },
+  {
+    "id": "pm-yasasvi-post-matric",
+    "name": {
+      "en": "PM-YASASVI Post-Matric Scholarship (OBC, EBC, DNT)",
+      "hi": "पीएम-यशस्वी पोस्ट-मैट्रिक छात्रवृत्ति (ओबीसी, ईबीसी, डीएनटी)"
+    },
+    "ministry": "Ministry of Social Justice and Empowerment",
+    "level": "central",
+    "applicableStates": [],
+    "category": "education",
+    "description": {
+      "en": "Support for OBC, economically backward and denotified-tribe students after Class 10.",
+      "hi": "10वीं के बाद पढ़ने वाले ओबीसी, आर्थिक रूप से पिछड़े और विमुक्त जनजाति छात्रों की मदद।"
+    },
+    "benefits": [
+      {
+        "en": "Academic allowance depending on the course",
+        "hi": "कोर्स के अनुसार पढ़ाई का भत्ता"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "eq",
+          "value": "student"
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "casteCategory",
+          "op": "eq",
+          "value": "OBC"
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "EBC and DNT students also qualify but the profile does not record those groups. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "educationLevel",
+          "op": "in",
+          "value": [
+            "higher-secondary",
+            "diploma-iti",
+            "undergraduate",
+            "postgraduate"
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "annualFamilyIncome",
+          "op": "lte",
+          "value": 250000
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Sources disagree: some states use a lower limit. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "Seats are limited and the income limit can differ by state",
+        "hi": "सीटें सीमित हैं और आय सीमा राज्य के अनुसार अलग हो सकती है",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Caste certificate",
+        "hi": "जाति प्रमाण पत्र"
+      },
+      {
+        "en": "Income certificate",
+        "hi": "आय प्रमाण पत्र"
+      },
+      {
+        "en": "Last mark sheets",
+        "hi": "पिछली कक्षाओं की मार्कशीट"
+      },
+      {
+        "en": "Admission proof or fee receipt",
+        "hi": "दाखिले का प्रमाण या फीस रसीद"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://scholarships.gov.in/",
+    "sources": [],
+    "lastVerified": null,
+    "todo": "Confirm the income limit and allowance amounts."
+  },
+  {
+    "id": "vb-g-ram-g",
+    "name": {
+      "en": "VB-G RAM G rural work guarantee (replaced MGNREGA)",
+      "hi": "वीबी-जी राम जी ग्रामीण रोज़गार गारंटी (मनरेगा की जगह)"
+    },
+    "ministry": "Ministry of Rural Development",
+    "level": "central",
+    "applicableStates": [],
+    "category": "employment",
+    "description": {
+      "en": "Guaranteed wage work for rural households whose adults are willing to do unskilled manual work. It replaced MGNREGA on 1 July 2026.",
+      "hi": "ग्रामीण परिवारों को मज़दूरी के काम की गारंटी, जिनके वयस्क शारीरिक श्रम करने को तैयार हैं। 1 जुलाई 2026 से मनरेगा की जगह लागू।"
+    },
+    "benefits": [
+      {
+        "en": "At least 125 days of paid work per rural household per year",
+        "hi": "हर ग्रामीण परिवार को साल में कम से कम 125 दिन का मज़दूरी काम"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "in",
+          "value": [
+            "daily-wage",
+            "agricultural-labourer",
+            "farmer",
+            "unemployed",
+            "homemaker"
+          ]
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Proxy for willingness to do unskilled manual work; the law does not restrict occupation. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "ruralUrban",
+          "op": "eq",
+          "value": "rural"
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "age",
+          "op": "gte",
+          "value": 18
+        },
+        "weight": 1,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "You need a job card from the Gram Panchayat and must ask for work; work can pause in peak farming season",
+        "hi": "ग्राम पंचायत से जॉब कार्ड बनवाना और काम माँगना होगा; खेती के मुख्य मौसम में काम रुक सकता है",
+        "capsStatus": false
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Passport-size photo",
+        "hi": "पासपोर्ट साइज़ फोटो"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://vbgramg.dord.gov.in/",
+    "sources": [
+      "https://upstox.com/news/business-news/latest-updates/vb-g-ram-g-act-to-replace-mgnrega-from-july-1-what-changes-for-rural-workers/article-193471/"
+    ],
+    "lastVerified": null,
+    "todo": "Compare with the Act and the state's notified scheme; current values come from news reports."
+  },
+  {
+    "id": "pm-svanidhi",
+    "name": {
+      "en": "PM SVANidhi (street vendor loan)",
+      "hi": "पीएम स्वनिधि (रेहड़ी-पटरी वालों का लोन)"
+    },
+    "ministry": "Ministry of Housing and Urban Affairs",
+    "level": "central",
+    "applicableStates": [],
+    "category": "business",
+    "description": {
+      "en": "Collateral-free working-capital loans for street vendors.",
+      "hi": "रेहड़ी-पटरी वालों को बिना गारंटी का कर्ज़।"
+    },
+    "benefits": [
+      {
+        "en": "First loan up to ₹15,000, then up to ₹25,000 and ₹50,000 after repayment on time",
+        "hi": "पहला कर्ज़ ₹15,000 तक, समय पर चुकाने पर ₹25,000 और फिर ₹50,000 तक"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "eq",
+          "value": "street-vendor"
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "You need a vending certificate, vendor ID or a letter from the town body",
+        "hi": "नगर निकाय का वेंडिंग प्रमाण पत्र, पहचान पत्र या सिफारिश पत्र चाहिए",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Vending certificate, vendor ID or recommendation letter",
+        "hi": "वेंडिंग प्रमाण पत्र, वेंडर पहचान पत्र या सिफारिश पत्र"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://www.myscheme.gov.in/schemes/pm-svanidhi",
+    "sources": [
+      "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-restructuring-extension-of-lending-period-beyond-31-12-2024-of-pm-street-vendors-atmanirbhar-nidhi-pm-svanidhi-scheme/"
+    ],
+    "lastVerified": "2026-12-04",
+    "todo": "pmsvanidhi.mohua.gov.in is the scheme portal but its certificate was revoked when checked on 2026-12-04; link back once fixed."
+  },
+  {
+    "id": "pm-vishwakarma",
+    "name": {
+      "en": "PM Vishwakarma (artisans)",
+      "hi": "पीएम विश्वकर्मा (कारीगर)"
+    },
+    "ministry": "Ministry of Micro, Small and Medium Enterprises",
+    "level": "central",
+    "applicableStates": [],
+    "category": "business",
+    "description": {
+      "en": "Training, tools and low-interest loans for traditional artisans in 18 trades.",
+      "hi": "18 पारंपरिक कामों के कारीगरों को ट्रेनिंग, औज़ार और सस्ता कर्ज़।"
+    },
+    "benefits": [
+      {
+        "en": "Toolkit incentive of up to ₹15,000",
+        "hi": "औज़ार के लिए ₹15,000 तक"
+      },
+      {
+        "en": "Loans of up to ₹3 lakh in two parts at 5% interest",
+        "hi": "दो हिस्सों में ₹3 लाख तक का कर्ज़, 5% ब्याज पर"
+      },
+      {
+        "en": "Skill training with a stipend of ₹500 per day",
+        "hi": "₹500 रोज़ के भत्ते के साथ ट्रेनिंग"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "eq",
+          "value": "artisan"
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Must be one of the 18 listed family-based trades. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "age",
+          "op": "gte",
+          "value": 18
+        },
+        "weight": 1,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "Your trade must be one of the 18 listed trades; one person per family; no government employee in the family",
+        "hi": "आपका काम 18 तय कामों में से होना चाहिए; परिवार से एक ही व्यक्ति; परिवार में सरकारी कर्मचारी न हो",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Ration card",
+        "hi": "राशन कार्ड"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://pmvishwakarma.gov.in/",
+    "sources": [
+      "https://myscheme.gov.in/schemes/pmv"
+    ],
+    "lastVerified": null,
+    "todo": "Compare the trade list and family definition with the official guidelines."
+  },
+  {
+    "id": "pm-mudra",
+    "name": {
+      "en": "PM Mudra Yojana (small business loan)",
+      "hi": "पीएम मुद्रा योजना"
+    },
+    "ministry": "Ministry of Finance, Department of Financial Services",
+    "level": "central",
+    "applicableStates": [],
+    "category": "business",
+    "description": {
+      "en": "Collateral-free loans for small non-farm businesses.",
+      "hi": "छोटे गैर-कृषि व्यवसायों के लिए बिना गारंटी का कर्ज़।"
+    },
+    "benefits": [
+      {
+        "en": "Business loan in size bands based on the stage of the business",
+        "hi": "व्यवसाय के स्तर के अनुसार अलग-अलग सीमा का कर्ज़"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "in",
+          "value": [
+            "self-employed",
+            "street-vendor",
+            "artisan"
+          ]
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "People starting a new business may also apply. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "age",
+          "op": "gte",
+          "value": 18
+        },
+        "weight": 1,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "The bank decides based on your business plan and repayment record",
+        "hi": "बैंक आपकी व्यवसाय योजना और कर्ज़ चुकाने के रिकॉर्ड पर फैसला करता है",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Business plan or project report",
+        "hi": "व्यवसाय योजना या प्रोजेक्ट रिपोर्ट"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      },
+      {
+        "en": "Passport-size photo",
+        "hi": "पासपोर्ट साइज़ फोटो"
+      }
+    ],
+    "applicationUrl": "https://www.jansamarth.in/",
+    "sources": [
+      "https://www.mudra.org.in/"
+    ],
+    "lastVerified": null,
+    "todo": "Loan bands left empty until confirmed on mudra.org.in."
+  },
+  {
+    "id": "stand-up-india",
+    "name": {
+      "en": "Stand-Up India (women, SC and ST entrepreneurs)",
+      "hi": "स्टैंड-अप इंडिया (महिला, एससी, एसटी उद्यमी)"
+    },
+    "ministry": "Ministry of Finance, Department of Financial Services",
+    "level": "central",
+    "applicableStates": [],
+    "category": "business",
+    "description": {
+      "en": "Bank loans for women, SC and ST entrepreneurs setting up a new enterprise.",
+      "hi": "नया उद्यम शुरू करने वाली महिलाओं और एससी/एसटी उद्यमियों को बैंक कर्ज़।"
+    },
+    "benefits": [
+      {
+        "en": "Loan above ₹10 lakh and up to ₹1 crore, covering up to 85% of the project cost",
+        "hi": "₹10 लाख से ₹1 करोड़ तक का कर्ज़, परियोजना लागत के 85% तक"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "in",
+          "value": [
+            "self-employed",
+            "artisan"
+          ]
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Proxy for wanting to start an enterprise. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "any": [
+            {
+              "field": "gender",
+              "op": "eq",
+              "value": "female"
+            },
+            {
+              "field": "casteCategory",
+              "op": "in",
+              "value": [
+                "SC",
+                "ST"
+              ]
+            }
+          ]
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "age",
+          "op": "gte",
+          "value": 18
+        },
+        "weight": 1,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "Only for a new (greenfield) enterprise, not an existing business",
+        "hi": "केवल नए उद्यम के लिए, पहले से चल रहे व्यवसाय के लिए नहीं",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Caste certificate",
+        "hi": "जाति प्रमाण पत्र"
+      },
+      {
+        "en": "Business plan or project report",
+        "hi": "व्यवसाय योजना या प्रोजेक्ट रिपोर्ट"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://www.standupmitra.in/",
+    "sources": [
+      "https://www.ibef.org/news/cabinet-approves-continuation-of-stand-up-india-scheme"
+    ],
+    "lastVerified": null,
+    "todo": "Extended to 31 March 2031 by the Cabinet on 11 November 2026; confirm against the revised guidelines when published."
+  },
+  {
+    "id": "e-shram",
+    "name": {
+      "en": "e-Shram registration (unorganised workers)",
+      "hi": "ई-श्रम पंजीकरण (असंगठित मज़दूर)"
+    },
+    "ministry": "Ministry of Labour and Employment",
+    "level": "central",
+    "applicableStates": [],
+    "category": "employment",
+    "description": {
+      "en": "National registration of unorganised workers, used to link them to social-security schemes.",
+      "hi": "असंगठित मज़दूरों का राष्ट्रीय पंजीकरण, जिससे सामाजिक सुरक्षा योजनाएँ जुड़ती हैं।"
+    },
+    "benefits": [
+      {
+        "en": "e-Shram card with a Universal Account Number that helps in accessing other schemes",
+        "hi": "ई-श्रम कार्ड और यूनिवर्सल अकाउंट नंबर, जो दूसरी योजनाएँ पाने में मदद करता है"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "in",
+          "value": [
+            "daily-wage",
+            "agricultural-labourer",
+            "street-vendor",
+            "artisan",
+            "self-employed"
+          ]
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "age",
+          "op": "gte",
+          "value": 16
+        },
+        "weight": 1,
+        "needsVerification": true,
+        "comment": "Earlier rules also had an upper age limit of 59. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "Members of EPFO or ESIC and income-tax payers are excluded",
+        "hi": "ईपीएफओ या ईएसआईसी के सदस्य और आयकर दाता शामिल नहीं हैं",
+        "capsStatus": false
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://eshram.gov.in/",
+    "sources": [],
+    "lastVerified": null,
+    "todo": "Amounts and rules come from general knowledge of the scheme and have not been compared with the official portal yet."
+  },
+  {
+    "id": "pmjjby",
+    "name": {
+      "en": "PM Jeevan Jyoti Bima Yojana (life insurance)",
+      "hi": "पीएम जीवन ज्योति बीमा योजना"
+    },
+    "ministry": "Ministry of Finance, Department of Financial Services",
+    "level": "central",
+    "applicableStates": [],
+    "category": "insurance",
+    "description": {
+      "en": "Low-cost yearly life insurance through your bank or post office.",
+      "hi": "बैंक या डाकघर से सस्ता सालाना जीवन बीमा।"
+    },
+    "benefits": [
+      {
+        "en": "₹2 lakh to the family on death from any cause, for ₹436 per year",
+        "hi": "₹436 सालाना में, किसी भी कारण से मृत्यु पर परिवार को ₹2 लाख"
+      }
+    ],
+    "beneficiary": "self",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "age",
+          "op": "between",
+          "value": [
+            18,
+            50
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "hasBankAccount",
+          "op": "eq",
+          "value": true
+        },
+        "weight": 1,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://jansuraksha.gov.in/",
+    "sources": [],
+    "lastVerified": null,
+    "todo": "Amounts and rules come from general knowledge of the scheme and have not been compared with the official portal yet."
+  },
+  {
+    "id": "pmsby",
+    "name": {
+      "en": "PM Suraksha Bima Yojana (accident insurance)",
+      "hi": "पीएम सुरक्षा बीमा योजना"
+    },
+    "ministry": "Ministry of Finance, Department of Financial Services",
+    "level": "central",
+    "applicableStates": [],
+    "category": "insurance",
+    "description": {
+      "en": "Very low-cost yearly accident insurance through your bank or post office.",
+      "hi": "बैंक या डाकघर से बहुत सस्ता सालाना दुर्घटना बीमा।"
+    },
+    "benefits": [
+      {
+        "en": "₹2 lakh for accidental death or full disability and ₹1 lakh for partial disability, for ₹20 per year",
+        "hi": "₹20 सालाना में, दुर्घटना में मृत्यु या पूर्ण विकलांगता पर ₹2 लाख और आंशिक विकलांगता पर ₹1 लाख"
+      }
+    ],
+    "beneficiary": "self",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "age",
+          "op": "between",
+          "value": [
+            18,
+            70
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "hasBankAccount",
+          "op": "eq",
+          "value": true
+        },
+        "weight": 1,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://jansuraksha.gov.in/",
+    "sources": [],
+    "lastVerified": null,
+    "todo": "Amounts and rules come from general knowledge of the scheme and have not been compared with the official portal yet."
+  },
+  {
+    "id": "pmjdy",
+    "name": {
+      "en": "PM Jan Dhan Yojana (bank account)",
+      "hi": "पीएम जन धन योजना (बैंक खाता)"
+    },
+    "ministry": "Ministry of Finance, Department of Financial Services",
+    "level": "central",
+    "applicableStates": [],
+    "category": "finance",
+    "description": {
+      "en": "Zero-balance bank account for people who do not have one.",
+      "hi": "जिनके पास बैंक खाता नहीं है, उनके लिए ज़ीरो बैलेंस खाता।"
+    },
+    "benefits": [
+      {
+        "en": "Basic bank account with no minimum balance and a RuPay card",
+        "hi": "बिना न्यूनतम राशि का बैंक खाता और रुपे कार्ड"
+      }
+    ],
+    "beneficiary": "self",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "hasBankAccount",
+          "op": "eq",
+          "value": false
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Passport-size photo",
+        "hi": "पासपोर्ट साइज़ फोटो"
+      }
+    ],
+    "applicationUrl": "https://pmjdy.gov.in/",
+    "sources": [],
+    "lastVerified": null,
+    "todo": "Amounts and rules come from general knowledge of the scheme and have not been compared with the official portal yet."
+  },
+  {
+    "id": "apy",
+    "name": {
+      "en": "Atal Pension Yojana",
+      "hi": "अटल पेंशन योजना"
+    },
+    "ministry": "Ministry of Finance, Department of Financial Services (PFRDA)",
+    "level": "central",
+    "applicableStates": [],
+    "category": "pension",
+    "description": {
+      "en": "Contributory pension for workers, mainly in the unorganised sector.",
+      "hi": "मुख्य रूप से असंगठित क्षेत्र के लोगों के लिए अंशदायी पेंशन।"
+    },
+    "benefits": [
+      {
+        "en": "Guaranteed pension of ₹1,000 to ₹5,000 per month from age 60, depending on your contribution",
+        "hi": "60 साल की उम्र से ₹1,000 से ₹5,000 महीना पेंशन, आपके अंशदान के अनुसार"
+      }
+    ],
+    "beneficiary": "self",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "age",
+          "op": "between",
+          "value": [
+            18,
+            40
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "hasBankAccount",
+          "op": "eq",
+          "value": true
+        },
+        "weight": 1,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "Income-tax payers cannot join",
+        "hi": "आयकर देने वाले इसमें शामिल नहीं हो सकते",
+        "capsStatus": false
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://www.npscra.proteantech.in/",
+    "sources": [
+      "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-for-continuation-of-atal-pension-yojana-apy-and-extension-of-funding-support-for-promotional-and-developmental-activities-and-gap-funding-till-2030-31/"
+    ],
+    "lastVerified": "2026-12-04",
+    "todo": "Most people enrol at their own bank; link to a bank-neutral enrolment page if one exists."
+  },
+  {
+    "id": "pm-sym",
+    "name": {
+      "en": "PM Shram Yogi Maandhan (worker pension)",
+      "hi": "पीएम श्रम योगी मानधन"
+    },
+    "ministry": "Ministry of Labour and Employment",
+    "level": "central",
+    "applicableStates": [],
+    "category": "pension",
+    "description": {
+      "en": "Contributory pension for low-income unorganised workers.",
+      "hi": "कम आय वाले असंगठित मज़दूरों के लिए अंशदायी पेंशन।"
+    },
+    "benefits": [
+      {
+        "en": "Pension of ₹3,000 per month after age 60; the government matches your contribution",
+        "hi": "60 साल के बाद ₹3,000 महीना पेंशन; सरकार आपके बराबर अंशदान करती है"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "in",
+          "value": [
+            "daily-wage",
+            "agricultural-labourer",
+            "street-vendor",
+            "artisan",
+            "self-employed"
+          ]
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "age",
+          "op": "between",
+          "value": [
+            18,
+            40
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "Your own income must be ₹15,000 per month or less, with no EPFO, ESIC or NPS membership",
+        "hi": "आपकी अपनी आय ₹15,000 महीना या कम हो और ईपीएफओ, ईएसआईसी या एनपीएस की सदस्यता न हो",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://maandhan.in/",
+    "sources": [],
+    "lastVerified": null,
+    "todo": "Amounts and rules come from general knowledge of the scheme and have not been compared with the official portal yet. Confirm that new enrolments are open."
+  },
+  {
+    "id": "nsap-old-age",
+    "name": {
+      "en": "PM Vridhavastha Pension (earlier IGNOAPS old-age pension)",
+      "hi": "पीएम वृद्धावस्था पेंशन (पहले इंदिरा गांधी वृद्धावस्था पेंशन)"
+    },
+    "ministry": "Ministry of Rural Development",
+    "level": "central",
+    "applicableStates": [],
+    "category": "pension",
+    "description": {
+      "en": "Monthly pension for older people from BPL families. States usually add to the central amount.",
+      "hi": "बीपीएल परिवारों के बुज़ुर्गों को मासिक पेंशन। राज्य अक्सर इसमें अपनी राशि जोड़ते हैं।"
+    },
+    "benefits": [
+      {
+        "en": "Central share of ₹200 per month (₹500 from age 80), plus any state top-up",
+        "hi": "केंद्र से ₹200 महीना (80 साल से ₹500), और राज्य की अतिरिक्त राशि"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "age",
+          "op": "gte",
+          "value": 60
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "any": [
+            {
+              "field": "bplCard",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "rationCardType",
+              "op": "in",
+              "value": [
+                "AAY",
+                "BPL"
+              ]
+            }
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "The state's BPL list decides. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Proof of age",
+        "hi": "उम्र का प्रमाण"
+      },
+      {
+        "en": "BPL card or proof",
+        "hi": "बीपीएल कार्ड या प्रमाण"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://nsap.dord.gov.in/",
+    "sources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264"
+    ],
+    "lastVerified": null,
+    "todo": "Renamed in October 2026 and continued in its existing form. Central amounts come from secondary sources."
+  },
+  {
+    "id": "nsap-widow",
+    "name": {
+      "en": "PM Vidhawa Pension (earlier IGNWPS widow pension)",
+      "hi": "पीएम विधवा पेंशन (पहले इंदिरा गांधी विधवा पेंशन)"
+    },
+    "ministry": "Ministry of Rural Development",
+    "level": "central",
+    "applicableStates": [],
+    "category": "pension",
+    "description": {
+      "en": "Monthly pension for widows from BPL families. States usually add to the central amount.",
+      "hi": "बीपीएल परिवारों की विधवा महिलाओं को मासिक पेंशन। राज्य अक्सर इसमें अपनी राशि जोड़ते हैं।"
+    },
+    "benefits": [
+      {
+        "en": "Central share of ₹300 per month, plus any state top-up",
+        "hi": "केंद्र से ₹300 महीना और राज्य की अतिरिक्त राशि"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "maritalStatus",
+          "op": "eq",
+          "value": "widowed"
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "gender",
+          "op": "eq",
+          "value": "female"
+        },
+        "weight": 1,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "age",
+          "op": "between",
+          "value": [
+            40,
+            79
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "any": [
+            {
+              "field": "bplCard",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "rationCardType",
+              "op": "in",
+              "value": [
+                "AAY",
+                "BPL"
+              ]
+            }
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "The state's BPL list decides. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Husband's death certificate",
+        "hi": "पति का मृत्यु प्रमाण पत्र"
+      },
+      {
+        "en": "BPL card or proof",
+        "hi": "बीपीएल कार्ड या प्रमाण"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://nsap.dord.gov.in/",
+    "sources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264"
+    ],
+    "lastVerified": null,
+    "todo": "Renamed in October 2026 and continued in its existing form. Amount and age band come from secondary sources."
+  },
+  {
+    "id": "nsap-disability",
+    "name": {
+      "en": "PM Divyangjan Pension (earlier IGNDPS disability pension)",
+      "hi": "पीएम दिव्यांगजन पेंशन (पहले इंदिरा गांधी विकलांगता पेंशन)"
+    },
+    "ministry": "Ministry of Rural Development",
+    "level": "central",
+    "applicableStates": [],
+    "category": "disability",
+    "description": {
+      "en": "Monthly pension for persons with disability from BPL families.",
+      "hi": "बीपीएल परिवारों के दिव्यांगजनों को मासिक पेंशन।"
+    },
+    "benefits": [
+      {
+        "en": "Approved central share of ₹375 per month (₹625 from age 80), plus any state top-up",
+        "hi": "केंद्र की स्वीकृत राशि ₹375 महीना (80 साल से ₹625) और राज्य की अतिरिक्त राशि"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "disabilityPercent",
+          "op": "gte",
+          "value": 40
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Lowered from 80% to 40% by the Cabinet on 14 October 2026, with the minimum age removed. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "any": [
+            {
+              "field": "bplCard",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "rationCardType",
+              "op": "in",
+              "value": [
+                "AAY",
+                "BPL"
+              ]
+            }
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "The state's BPL list decides. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "The 40% limit and new amounts start only when the revised guidelines are issued; until then 80% disability may be required",
+        "hi": "40% की सीमा और नई राशि नए दिशा-निर्देश जारी होने पर ही लागू होगी; तब तक 80% दिव्यांगता ज़रूरी हो सकती है",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Disability certificate or UDID card",
+        "hi": "दिव्यांगता प्रमाण पत्र या यूडीआईडी कार्ड"
+      },
+      {
+        "en": "BPL card or proof",
+        "hi": "बीपीएल कार्ड या प्रमाण"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://nsap.dord.gov.in/",
+    "sources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323264"
+    ],
+    "lastVerified": "2026-12-04",
+    "todo": "Remove the manual check once the revised NSAP guidelines are in force."
+  },
+  {
+    "id": "up-kanya-sumangala",
+    "name": {
+      "en": "UP Mukhyamantri Kanya Sumangala Yojana",
+      "hi": "उत्तर प्रदेश मुख्यमंत्री कन्या सुमंगला योजना"
+    },
+    "ministry": "Government of Uttar Pradesh, Women and Child Development",
+    "level": "state",
+    "applicableStates": [
+      "Uttar Pradesh"
+    ],
+    "category": "women",
+    "description": {
+      "en": "Staged cash support for daughters from birth to higher education.",
+      "hi": "बेटियों को जन्म से उच्च शिक्षा तक चरणों में आर्थिक सहायता।"
+    },
+    "benefits": [
+      {
+        "en": "Money paid in stages at birth, vaccination, school and college admission",
+        "hi": "जन्म, टीकाकरण, स्कूल और कॉलेज में दाखिले पर चरणों में पैसा"
+      }
+    ],
+    "beneficiary": "family",
+    "relations": [
+      "daughter"
+    ],
+    "eligibility": [
+      {
+        "rule": {
+          "field": "relation",
+          "op": "eq",
+          "value": "daughter"
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "annualFamilyIncome",
+          "op": "lte",
+          "value": 300000
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "The family may have at most two children (twins excepted), and each stage has its own conditions",
+        "hi": "परिवार में अधिकतम दो बच्चे हों (जुड़वाँ की छूट), और हर चरण की अपनी शर्तें हैं",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Proof of residence in the state",
+        "hi": "राज्य का निवास प्रमाण पत्र"
+      },
+      {
+        "en": "Income certificate",
+        "hi": "आय प्रमाण पत्र"
+      },
+      {
+        "en": "Birth certificate of the girl",
+        "hi": "बेटी का जन्म प्रमाण पत्र"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://www.mksy.up.gov.in/",
+    "sources": [
+      "https://www.mksy.up.gov.in/women_welfare/citizen/check-eligibility.php",
+      "https://www.myscheme.gov.in/schemes/ksy"
+    ],
+    "lastVerified": "2026-12-04",
+    "todo": "Total amount left out: sources give both ₹15,000 and ₹25,000."
+  },
+  {
+    "id": "up-old-age-pension",
+    "name": {
+      "en": "UP Old Age Pension",
+      "hi": "उत्तर प्रदेश वृद्धावस्था पेंशन"
+    },
+    "ministry": "Government of Uttar Pradesh, Social Welfare Department",
+    "level": "state",
+    "applicableStates": [
+      "Uttar Pradesh"
+    ],
+    "category": "pension",
+    "description": {
+      "en": "Monthly pension for older residents of Uttar Pradesh with low income.",
+      "hi": "उत्तर प्रदेश के कम आय वाले बुज़ुर्गों को मासिक पेंशन।"
+    },
+    "benefits": [
+      {
+        "en": "₹1,000 per month",
+        "hi": "₹1,000 महीना"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "age",
+          "op": "gte",
+          "value": 60
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "any": [
+            {
+              "all": [
+                {
+                  "field": "ruralUrban",
+                  "op": "eq",
+                  "value": "rural"
+                },
+                {
+                  "field": "annualFamilyIncome",
+                  "op": "lte",
+                  "value": 46080
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "field": "ruralUrban",
+                  "op": "eq",
+                  "value": "urban"
+                },
+                {
+                  "field": "annualFamilyIncome",
+                  "op": "lte",
+                  "value": 56460
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "You must not receive another government pension",
+        "hi": "आपको कोई दूसरी सरकारी पेंशन नहीं मिलनी चाहिए",
+        "capsStatus": false
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Proof of age",
+        "hi": "उम्र का प्रमाण"
+      },
+      {
+        "en": "Income certificate",
+        "hi": "आय प्रमाण पत्र"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://www.myscheme.gov.in/schemes/upoaps",
+    "sources": [],
+    "lastVerified": null,
+    "todo": "sspy-up.gov.in is the scheme portal but its certificate had expired when checked on 2026-12-04; link back once fixed. Amount and income limits come from secondary sources; compare with sspy-up.gov.in."
+  },
+  {
+    "id": "up-widow-pension",
+    "name": {
+      "en": "UP Destitute Women (Widow) Pension",
+      "hi": "उत्तर प्रदेश निराश्रित महिला (विधवा) पेंशन"
+    },
+    "ministry": "Government of Uttar Pradesh, Women Welfare Department",
+    "level": "state",
+    "applicableStates": [
+      "Uttar Pradesh"
+    ],
+    "category": "pension",
+    "description": {
+      "en": "Monthly pension for widows in Uttar Pradesh.",
+      "hi": "उत्तर प्रदेश की विधवा महिलाओं को मासिक पेंशन।"
+    },
+    "benefits": [
+      {
+        "en": "₹1,000 per month",
+        "hi": "₹1,000 महीना"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "maritalStatus",
+          "op": "eq",
+          "value": "widowed"
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "gender",
+          "op": "eq",
+          "value": "female"
+        },
+        "weight": 1,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "age",
+          "op": "gte",
+          "value": 18
+        },
+        "weight": 1,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "A family income limit applies, and you must not receive another pension or have remarried",
+        "hi": "परिवार की आय सीमा लागू है; दूसरी पेंशन न मिलती हो और पुनर्विवाह न हुआ हो",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Husband's death certificate",
+        "hi": "पति का मृत्यु प्रमाण पत्र"
+      },
+      {
+        "en": "Income certificate",
+        "hi": "आय प्रमाण पत्र"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://www.myscheme.gov.in/schemes/wpup",
+    "sources": [
+      "https://www.myscheme.gov.in/schemes/wpup"
+    ],
+    "lastVerified": null,
+    "todo": "sspy-up.gov.in is the scheme portal but its certificate had expired when checked on 2026-12-04; link back once fixed. Income limit left out of the rules because sources disagree."
+  },
+  {
+    "id": "up-divyang-pension",
+    "name": {
+      "en": "UP Divyang (Disability) Pension",
+      "hi": "उत्तर प्रदेश दिव्यांग पेंशन"
+    },
+    "ministry": "Government of Uttar Pradesh, Department for Empowerment of Persons with Disabilities",
+    "level": "state",
+    "applicableStates": [
+      "Uttar Pradesh"
+    ],
+    "category": "disability",
+    "description": {
+      "en": "Monthly pension for persons with disability in Uttar Pradesh.",
+      "hi": "उत्तर प्रदेश के दिव्यांगजनों को मासिक पेंशन।"
+    },
+    "benefits": [
+      {
+        "en": "₹1,000 per month",
+        "hi": "₹1,000 महीना"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "disabilityPercent",
+          "op": "gte",
+          "value": 40
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "age",
+          "op": "gte",
+          "value": 18
+        },
+        "weight": 1,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "any": [
+            {
+              "all": [
+                {
+                  "field": "ruralUrban",
+                  "op": "eq",
+                  "value": "rural"
+                },
+                {
+                  "field": "annualFamilyIncome",
+                  "op": "lte",
+                  "value": 46080
+                }
+              ]
+            },
+            {
+              "all": [
+                {
+                  "field": "ruralUrban",
+                  "op": "eq",
+                  "value": "urban"
+                },
+                {
+                  "field": "annualFamilyIncome",
+                  "op": "lte",
+                  "value": 56460
+                }
+              ]
+            }
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "You must not receive another government pension",
+        "hi": "आपको कोई दूसरी सरकारी पेंशन नहीं मिलनी चाहिए",
+        "capsStatus": false
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Disability certificate or UDID card",
+        "hi": "दिव्यांगता प्रमाण पत्र या यूडीआईडी कार्ड"
+      },
+      {
+        "en": "Income certificate",
+        "hi": "आय प्रमाण पत्र"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://www.myscheme.gov.in/schemes/dpyup",
+    "sources": [
+      "https://www.myscheme.gov.in/schemes/dpyup"
+    ],
+    "lastVerified": null,
+    "todo": "sspy-up.gov.in is the scheme portal but its certificate had expired when checked on 2026-12-04; link back once fixed. Amount and income limits come from secondary sources; compare with sspy-up.gov.in."
+  },
+  {
+    "id": "mh-ladki-bahin",
+    "name": {
+      "en": "Maharashtra Majhi Ladki Bahin Yojana",
+      "hi": "महाराष्ट्र माझी लाडकी बहीण योजना"
+    },
+    "ministry": "Government of Maharashtra, Women and Child Development",
+    "level": "state",
+    "applicableStates": [
+      "Maharashtra"
+    ],
+    "category": "women",
+    "description": {
+      "en": "Monthly support for women in Maharashtra from lower-income families.",
+      "hi": "महाराष्ट्र की कम आय वाले परिवारों की महिलाओं को मासिक सहायता।"
+    },
+    "benefits": [
+      {
+        "en": "₹1,500 per month to the bank account",
+        "hi": "₹1,500 महीना बैंक खाते में"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "gender",
+          "op": "eq",
+          "value": "female"
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "age",
+          "op": "between",
+          "value": [
+            21,
+            65
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "annualFamilyIncome",
+          "op": "lte",
+          "value": 250000
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "Check on the official portal whether new applications are open; e-KYC is compulsory",
+        "hi": "सरकारी पोर्टल पर देखें कि नए आवेदन खुले हैं या नहीं; ई-केवाईसी अनिवार्य है",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Proof of residence in the state",
+        "hi": "राज्य का निवास प्रमाण पत्र"
+      },
+      {
+        "en": "Income certificate",
+        "hi": "आय प्रमाण पत्र"
+      },
+      {
+        "en": "Ration card",
+        "hi": "राशन कार्ड"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://ladakibahin.maharashtra.gov.in/",
+    "sources": [],
+    "lastVerified": null,
+    "todo": "Sources disagree on whether new applications are open. Rules come from secondary sources."
+  },
+  {
+    "id": "mh-namo-shetkari",
+    "name": {
+      "en": "Maharashtra Namo Shetkari Mahasanman Nidhi",
+      "hi": "महाराष्ट्र नमो शेतकरी महासन्मान निधि"
+    },
+    "ministry": "Government of Maharashtra, Agriculture Department",
+    "level": "state",
+    "applicableStates": [
+      "Maharashtra"
+    ],
+    "category": "agriculture",
+    "description": {
+      "en": "State top-up for Maharashtra farmers who receive PM-KISAN.",
+      "hi": "पीएम-किसान पाने वाले महाराष्ट्र के किसानों को राज्य की अतिरिक्त मदद।"
+    },
+    "benefits": [
+      {
+        "en": "₹6,000 per year, in addition to PM-KISAN",
+        "hi": "पीएम-किसान के अलावा साल में ₹6,000"
+      }
+    ],
+    "beneficiary": "self",
+    "eligibility": [
+      {
+        "rule": {
+          "field": "occupation",
+          "op": "eq",
+          "value": "farmer"
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "landHoldingAcres",
+          "op": "gt",
+          "value": 0
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "You must already be a PM-KISAN beneficiary",
+        "hi": "आप पहले से पीएम-किसान के लाभार्थी होने चाहिए",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Land ownership papers",
+        "hi": "ज़मीन के कागज़ात"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://nsmny.mahait.org/",
+    "sources": [
+      "https://www.myscheme.gov.in/schemes/namo-shetkari-mahasanman-nidhi-yojana"
+    ],
+    "lastVerified": null,
+    "todo": "Confirm whether a separate application is needed."
+  },
+  {
+    "id": "mh-sanjay-gandhi-niradhar",
+    "name": {
+      "en": "Maharashtra Sanjay Gandhi Niradhar Anudan Yojana",
+      "hi": "महाराष्ट्र संजय गांधी निराधार अनुदान योजना"
+    },
+    "ministry": "Government of Maharashtra, Social Justice and Special Assistance",
+    "level": "state",
+    "applicableStates": [
+      "Maharashtra"
+    ],
+    "category": "pension",
+    "description": {
+      "en": "Monthly support for destitute people, including widows and persons with disability.",
+      "hi": "निराधार लोगों को मासिक सहायता, जिनमें विधवा और दिव्यांग भी शामिल हैं।"
+    },
+    "benefits": [
+      {
+        "en": "₹1,500 per month",
+        "hi": "₹1,500 महीना"
+      }
+    ],
+    "beneficiary": "any",
+    "eligibility": [
+      {
+        "rule": {
+          "any": [
+            {
+              "field": "maritalStatus",
+              "op": "in",
+              "value": [
+                "widowed",
+                "divorced",
+                "separated"
+              ]
+            },
+            {
+              "field": "disabilityPercent",
+              "op": "gte",
+              "value": 40
+            },
+            {
+              "field": "housingStatus",
+              "op": "eq",
+              "value": "houseless"
+            }
+          ]
+        },
+        "weight": 3,
+        "needsVerification": true,
+        "comment": "Proxy for the department's definition of destitute. Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "field": "age",
+          "op": "between",
+          "value": [
+            18,
+            65
+          ]
+        },
+        "weight": 1,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      },
+      {
+        "rule": {
+          "any": [
+            {
+              "field": "bplCard",
+              "op": "eq",
+              "value": true
+            },
+            {
+              "field": "annualFamilyIncome",
+              "op": "lte",
+              "value": 21000
+            }
+          ]
+        },
+        "weight": 2,
+        "needsVerification": true,
+        "comment": "Criteria change. Check against myscheme.gov.in and the official portal before relying on this rule."
+      }
+    ],
+    "manualChecks": [
+      {
+        "en": "A local committee decides who counts as destitute",
+        "hi": "कौन निराधार है, यह स्थानीय समिति तय करती है",
+        "capsStatus": true
+      }
+    ],
+    "documents": [
+      {
+        "en": "Aadhaar card",
+        "hi": "आधार कार्ड"
+      },
+      {
+        "en": "Proof of residence in the state",
+        "hi": "राज्य का निवास प्रमाण पत्र"
+      },
+      {
+        "en": "Income certificate",
+        "hi": "आय प्रमाण पत्र"
+      },
+      {
+        "en": "Bank passbook",
+        "hi": "बैंक पासबुक"
+      }
+    ],
+    "applicationUrl": "https://sjsa.maharashtra.gov.in/en/scheme/sanjay-gandhi-niradhar-anudan-yojana/",
+    "sources": [
+      "https://sjsa.maharashtra.gov.in/en/scheme/sanjay-gandhi-niradhar-anudan-yojana/"
+    ],
+    "lastVerified": "2026-12-04",
+    "todo": "A higher amount and income limit for persons with disability is reported but unconfirmed."
+  }
+]

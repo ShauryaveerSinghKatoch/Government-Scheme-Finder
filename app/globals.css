@@ -1,26 +1,99 @@
 @import "tailwindcss";
 
+/*
+ * Colours follow painted public walls: limewash, neel (indigo) and a geru (red ochre) band.
+ * Light only, on purpose: phones are mostly used outdoors. All text pairs meet WCAG AA.
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --limewash: #f2f6f3;
+  --ink: #14213a;
+  --neel: #1b3a8a;
+  --neel-deep: #142c6b;
+  --geru: #a63c22;
+
+  --background: var(--limewash);
+  --foreground: var(--ink);
+  --card: #ffffff;
+  --card-foreground: var(--ink);
+  --popover: #ffffff;
+  --popover-foreground: var(--ink);
+  --primary: var(--neel);
+  --primary-foreground: #ffffff;
+  --secondary: #e2e9fa;
+  --secondary-foreground: var(--neel-deep);
+  --muted: #e3eae5;
+  --muted-foreground: #45536b;
+  --accent: #e2e9fa;
+  --accent-foreground: var(--neel-deep);
+  --destructive: #a1261b;
+  --destructive-foreground: #ffffff;
+  --border: #bccac1;
+  --input: #74857b;
+  --ring: #c2570c;
+  --strong: #d5eedd;
+  --strong-foreground: #0d4a2c;
+  --possible: #fdebbd;
+  --possible-foreground: #5c3a00;
+  --radius: 0.75rem;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-deep: var(--neel-deep);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-geru: var(--geru);
+  --color-strong: var(--strong);
+  --color-strong-foreground: var(--strong-foreground);
+  --color-possible: var(--possible);
+  --color-possible-foreground: var(--possible-foreground);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  /* System fonts only: every Android phone ships Noto for these scripts, so nothing is downloaded. */
+  --font-sans: system-ui, "Noto Sans", "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans Tamil",
+    "Noto Sans Telugu", "Noto Sans Gujarati", "Noto Sans Kannada", "Noto Sans Malayalam", "Noto Sans Gurmukhi",
+    "Nirmala UI", sans-serif;
+  --animate-ripple: ripple 1.6s ease-out infinite;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@keyframes ripple {
+  from { transform: scale(1); opacity: 0.45; }
+  to { transform: scale(1.55); opacity: 0; }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  * { @apply border-border; }
+  html { font-size: 106.25%; -webkit-text-size-adjust: 100%; }
+  /* Reading distance is longer and the pointer finer on a desktop, so text can be a little smaller. */
+  @media (min-width: 80rem) { html { font-size: 100%; } }
+  body { @apply bg-background text-foreground font-sans leading-relaxed antialiased; }
+  h1, h2, h3 { @apply leading-snug font-bold; text-wrap: balance; }
+  :focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
+  button, select, summary, [role="button"] { cursor: pointer; touch-action: manipulation; }
+  button:disabled { cursor: not-allowed; }
+  summary { list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
