@@ -80,7 +80,8 @@ sentences. Matching, income and land arithmetic, and conflict handling are plain
 | --- | --- |
 | `app/api/` | `extract`, `match`, `followup`, `explain`, `stt`, `tts` |
 | `components/` | Screens; `components/ui/` holds the shadcn-style primitives |
-| `data/schemes.json` | Scheme records |
+| `data/schemes.json` | Scheme records, in English and Hindi |
+| `data/translations/` | Scheme text in the other eight languages, keyed by the English text |
 | `lib/domain/`, `lib/schemas/` | Fields, options, states; Zod schemas and types |
 | `lib/config/questions.ts` | Question tiers, limits and stop phrases |
 | `lib/questions/` | Decides the next questions, when to stop, and the refine chips |
@@ -183,17 +184,24 @@ Shortcuts: **Ctrl+M** starts or stops the microphone, **Esc** stops the voice, *
 3. Never guess an amount or link. Leave it out and describe the gap in `todo`.
 4. Run `npm test`. Malformed records fail there and at startup.
 
-## Add or finish a language
+## Languages
 
-To finish one that is listed (bn, mr, ta, te, gu, kn, ml, pa):
+The interface is fully translated into Hindi, English, Bengali, Marathi, Tamil, Telugu, Gujarati, Kannada, Malayalam
+and Punjabi (`lib/i18n/locales/`). The eight languages other than Hindi and English were machine-assisted; have a
+native speaker review each one before launch.
 
-1. Open `lib/i18n/locales/<code>.ts` and translate sections from `en.ts`. Keep keys and `{placeholders}` unchanged.
-2. Missing keys appear in English. Once every key exists, the "partly translated" banner disappears.
-3. Update the list of complete languages in `tests/data.test.ts`.
+Scheme names, descriptions, benefits, checks and documents are shown in all ten languages. English and Hindi live in
+`data/schemes.json`; the other eight are in `data/translations/<code>.json`, each mapping an English text to its
+translation (so "Aadhaar card" is translated once for every scheme). They are added to the records when the data loads
+(`lib/data/translations.ts`). The ministry name and the official links stay in English.
 
-To add a new one, first add it to `lib/i18n/languages.ts` with its speech code (for example `or-IN`), create the locale
-file and register it in `lib/i18n/dictionary.ts`. TypeScript points out anything you miss. Scheme text itself is
-stored in English and Hindi; the LLM translates it when explaining.
+When you change or add English text in `data/schemes.json`, add the same text to every translation file.
+`tests/data.test.ts` fails if a text has no translation, if a translation is no longer used, or if a translation's
+numbers (amounts, ages, percentages) differ from the English.
+
+To add a language, add it to `lib/i18n/languages.ts` with its speech code (for example `or-IN`), copy `en.ts` to a new
+locale file typed as `Dictionary`, and register it in `lib/i18n/dictionary.ts`. TypeScript reports missing keys, and
+`tests/data.test.ts` checks that every text keeps its `{placeholders}` and is not left in English.
 
 ## Privacy and safety
 
@@ -214,7 +222,8 @@ stored in English and Hindi; the LLM translates it when explaining.
   were compared with a source, some of them only through search results quoting it. Review every record before launch.
 - **OpenAI text-to-speech has an end date.** OpenAI has announced that all current `/v1/audio/speech` models shut down
   on 6 January 2027. Browser speech is the default; a new `TTSProvider` is needed for anything better.
-- **Eight languages have an English interface** until translated. LLM questions and explanations are in the language.
+- **Eight translations are unreviewed** (bn, mr, ta, te, gu, kn, ml, pa), both the interface and the scheme text. The
+  scheme text matters most: check amounts and conditions against the English before launch.
 - **Browser speech varies.** Firefox has no recognition, and many devices lack voices for some languages.
 - **The offline extractor is basic.** It knows common Hindi, Hinglish and English phrases only.
 - **Bigha and katha differ between districts.** Conversions use one typical value per state and are marked for checking.

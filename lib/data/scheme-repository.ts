@@ -1,4 +1,5 @@
 import rawSchemes from "@/data/schemes.json";
+import { withTranslations } from "@/lib/data/translations";
 import { schemeListSchema, type Scheme } from "@/lib/schemas/scheme";
 
 /**
@@ -15,7 +16,7 @@ export class JsonSchemeRepository implements SchemeRepository {
 
   /** Throws if any record is malformed, so bad data is caught at startup and in tests. */
   constructor(raw: unknown = rawSchemes) {
-    this.schemes = schemeListSchema.parse(raw);
+    this.schemes = schemeListSchema.parse(withTranslations(raw));
   }
 
   async list(): Promise<readonly Scheme[]> {

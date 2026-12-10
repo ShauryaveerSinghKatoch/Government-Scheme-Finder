@@ -48,7 +48,13 @@ export const eligibilityRuleSchema = z.object({
 });
 export type EligibilityRule = z.infer<typeof eligibilityRuleSchema>;
 
-const localized = z.object({ en: z.string().min(1), hi: z.string().min(1) });
+const text = z.string().min(1);
+/** English and Hindi are stored in the record; other languages are added from `data/translations/` on load. */
+const localized = z.object({
+  en: text, hi: text,
+  bn: text.optional(), mr: text.optional(), ta: text.optional(), te: text.optional(),
+  gu: text.optional(), kn: text.optional(), ml: text.optional(), pa: text.optional(),
+});
 export type Localized = z.infer<typeof localized>;
 
 export const schemeSchema = z

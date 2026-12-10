@@ -64,9 +64,9 @@ export function describeCondition(dict: Dictionary, condition: Condition): strin
   }
 }
 
-/** Scheme records exist in English and Hindi; Marathi readers get the Devanagari version. */
+/** Scheme text in the chosen language; English if a translation is missing (Hindi for Marathi, which shares the script). */
 export function localize(text: Localized, language: Language): string {
-  return language === "hi" || language === "mr" ? text.hi : text.en;
+  return text[language] ?? (language === "mr" ? text.hi : text.en);
 }
 
 export function personLabel(dict: Dictionary, relation: Relation | "self", beneficiary?: Scheme["beneficiary"]): string {

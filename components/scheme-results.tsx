@@ -45,8 +45,8 @@ function sortMatches(matches: SchemeMatch[], sort: Sort, dict: Dictionary, langu
 
 function matchesSearch({ scheme }: SchemeMatch, query: string): boolean {
   const words = query.toLowerCase().split(/\s+/).filter(Boolean);
-  // Both languages, so "pension" also finds a scheme shown in Hindi.
-  const text = [scheme.name, scheme.description, ...scheme.benefits].flatMap((t) => [t.en, t.hi]).join(" ").toLowerCase();
+  // Every language, so "pension" also finds a scheme shown in Tamil.
+  const text = [scheme.name, scheme.description, ...scheme.benefits].flatMap((t) => Object.values(t)).join(" ").toLowerCase();
   return words.every((word) => text.includes(word));
 }
 
